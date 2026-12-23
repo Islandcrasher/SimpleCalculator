@@ -15,3 +15,5 @@
 [INFO] Total time:  21.555 s
 [INFO] Finished at: 2026-12-23T21:27:25+02:00
 [INFO] ------------------------------------------------------------------------
+
+github: "https://github.com/Islandcrasher/SimpleCalculator"
